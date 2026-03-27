@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>GlassMorphism</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: black;
+        color: white;
+        height: 100vh;
+
+        position: relative;
+      }
+      .d-center {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .roboto-mono {
+        font-family: "Roboto Mono", monospace;
+        font-optical-sizing: auto;
+        font-weight: 700px;
+        font-style: normal;
+      }
+
+      .c1,
+      .c2,
+      .c3,
+      .c4 {
+        width: 150px;
+        height: 150px;
+        position: absolute;
+      }
+      .c1 {
+        background: linear-gradient(orangered, yellow);
+        top: 50px;
+        left: 50px;
+        border-radius: 50% 50%;
+      }
+      .c2 {
+        background: linear-gradient(rgb(255, 192, 251), red);
+        height: 170px;
+        bottom: 50px;
+        left: 50px;
+        border-radius: 50% 50% 20% 10%;
+      }
+      .c3 {
+        background: linear-gradient(yellow, green);
+        bottom: 50px;
+        right: 50px;
+        border-radius: 30% 20% 60% 40%;
+      }
+      .stack {
+        height: 100vh;
+        width: 100vw;
+        backdrop-filter: blur(20px);
+      }
+      .cc {
+        background: rgba(170, 167, 167, 0.269);
+        position: absolute;
+        width: 450px;
+        height: 250px;
+        padding: 1rem;
+        border: 1px solid rgba(208, 202, 202, 0.669);
+        border-radius: 16px;
+        box-shadow: 0 4px 30px rgba(128, 128, 128, 0.511);
+        backdrop-filter: blur(10px);
+      }
+      .title {
+        font-size: 1.5rem;
+      }
+      .num {
+        font-size: 2rem;
+        margin-top: 5rem;
+        font-weight: bolder;
+      }
+      .details {
+        margin-top: 1.5rem;
+        display: flex;
+        justify-content: space-between;
+        text-transform: uppercase;
+      }
+      .top {
+        font-size: 0.7rem;
+      }
+      .btm {
+        font-size: 1.3rem;
+      }
+      .details > div:last-child {
+        font-size: 2.5rem;
+        font-weight: bolder;
+      }
+      .c4 {
+        background: linear-gradient(rgb(255, 0, 162), red);
+
+        right: calc(50% - 300px);
+        top: calc(50% - 200px);
+        border-radius: 50% 50%;
+      }
+    </style>
+  </head>
+  <body class="d-center">
+    <div class="c1"></div>
+    <div class="c2"></div>
+    <div class="c3"></div>
+    <div class="stack"></div>
+    <div class="c4"></div>
+    <div class="cc">
+      <div class="title">Credit Card</div>
+      <div class="num roboto-mono">4242 3434 3232 3434</div>
+      <div class="details">
+        <div>
+          <div class="top">card holder</div>
+          <div class="btm">pema selden</div>
+        </div>
+        <div>
+          <div class="top">expiry date</div>
+          <div class="btm">27/28</div>
+        </div>
+        <div>visa</div>
+      </div>
+    </div>
+  </body>
+</html>
